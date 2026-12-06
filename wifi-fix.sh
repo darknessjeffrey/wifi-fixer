@@ -1,4 +1,6 @@
 #!/usr/bin/env bash
+# Made by Lucifer
+# Telegram: @LuciferXFighter
 # wifi-fixer
 # Problem: Wi-Fi will not connect, or the network list is empty.
 # This script shows the current connection state, restarts
